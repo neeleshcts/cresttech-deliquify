@@ -1,0 +1,633 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+:root {
+    --darkblue: #000757;
+    --lightblue: #722ee7;
+    --lightgrey: #eee3fa;
+    --fs16: 16px;
+    --fontfamily: Manrope,sans-serif;
+}
+
+
+
+.logo-image{
+    height: 30px;
+    width: 30px;
+    margin-right: 5px;
+}
+
+.topbar {
+    background: #ffffff;
+    border-bottom: 1px solid rgba(96, 165, 250, 0.16);
+}
+
+.topbar-inner {
+    /* display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0; */
+    gap: 0px;
+}
+
+.topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+    text-decoration: none;
+    color: #1d4ed8;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.logo-logo{
+    max-width: 166.1px;
+    height: auto;    
+    margin: -35px;
+}
+.brand-mark {
+    width: 44px;
+    height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2563eb 0%, #93c5fd 100%);
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: 800;
+}
+
+.plan-switch {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 6px;    
+    border-radius: 999px;
+    background: #F3F4F6;    
+}
+
+.nav-pill {
+    border: none;
+    background: transparent;
+    
+    border-radius: 999px;
+    color: #475569;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nav-pill.active {
+    background: #ffffff;
+    color: var(--lightblue);    
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+
+}
+
+.topbar-right a {
+    color: #475569;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.topbar-right{
+ list-style: none;
+}
+
+.topbar-right a:hover {
+    color: #1d4ed8;
+}
+
+
+
+.hamburger{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;       
+}
+
+.hamburger-stick{
+    width: 26px;
+    height: 2px;
+    background-color: black;
+}
+
+.chevron {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    margin-left: 0.2rem;
+}
+
+.talk-sales {
+    border: 1px solid var(--lightblue);
+    border-radius: 18px;
+    padding: 0.75rem 1.5rem;
+    background: #ffffff;
+    color: var(--lightblue);
+    font-weight: 700;
+}
+
+.talk-sales span {
+    color: var(--lightblue);
+}
+
+.talk-sales:hover {
+    background: #eff6ff;
+}
+
+.hero{
+    background-color: var(--lightgrey);   
+    border-bottom-left-radius: 20%;     
+}
+
+.hero-container{
+    padding: 100px 0px;
+}
+
+.smooth-trading{
+    margin: 32px 0px 10px;
+    color: #000080;
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: px;
+}
+.hero-enlighten{
+    color: var(--lightblue);
+    font: 50px Manrope;
+    font-weight: 700;
+}
+
+.hero-title{
+    margin: 0px 0px 22px;
+    font-family: "Manrope", sans-serif
+}
+
+.hero-tagline{
+    color: #3d3d3d;
+    margin: 0px 0px 22px;
+    padding: 0px 65px 0px 0px;
+    font-size: 20px;
+}
+
+.hero-left-buttons{
+    margin: 15px 0px 0px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+}
+
+.hero-left{
+    padding: 0px 12px;
+}
+
+.btn-integrate-now{
+    background-color: var(--darkblue);
+    color: #ffffff;
+}
+
+.btn-talk-to-us{
+    background-color: #f4f5f6;
+    border-color: var(--darkblue);
+    color: var(--darkblue)
+}
+
+.card-outer{
+    margin: 11px;
+    padding: 14px;
+    height: 101px;
+    width: 101px;
+    border-radius: 50%;
+    background-color: white;
+}
+.card-inner{
+    height: 73px;
+    width: 73px;
+    background-color: blue;
+    border-radius: 50%;
+}
+
+
+.token-of-experience{
+    color: #878989;
+}
+
+
+.text-start  {
+    strong {
+        color: var(--lightblue);
+        font: 50px Manrope;
+        font-weight: 700;
+        display: block;
+    }
+}
+
+.drop-down-heading {
+    color: #001B4B8C;
+}
+
+.drop-down-eachItems {    
+    display: flex;
+    gap : 5px;
+    justify-content: flex-start;    
+}
+
+
+
+.dropdown-menu{
+    display: none;
+    height: auto;
+    width: 540px;        
+    box-shadow: 0 1.125rem 2.5rem -1.25rem rgba(0, 27, 75, .2), 0 .25rem .625rem -.25rem rgba(0, 27, 75, .06);
+    border-width: 0px;
+}
+
+.dropdown-menu p{
+    font-size: .8125rem;
+    font-weight: 400;
+    color: rgba(0, 27, 75, .55);
+}
+
+.dropdown-menu .col{
+    padding: .5rem;
+}
+
+    #products-dropdown {
+        position: absolute;
+        background-color: #ffffff;
+        top: 100%;
+        right: 40%;
+        max-width: 540px;         
+        padding: 16px 24px 24px;
+        box-shadow: 0 1.125rem 2.5rem -1.25rem rgba(0, 27, 75, .2), 0 .25rem .625rem -.25rem rgba(0, 27, 75, .06);
+        border-radius: .625rem;        
+    }
+    
+    #use-cases-dropdown {
+        position: absolute;
+        background-color: #ffffff;
+        top: 100%;
+        right: 40%;
+        max-width: 540px;         
+        padding: 16px 24px 24px;
+        box-shadow: 0 1.125rem 2.5rem -1.25rem rgba(0, 27, 75, .2), 0 .25rem .625rem -.25rem rgba(0, 27, 75, .06);
+        border-radius: .625rem;  
+        
+    }
+    #resources-dropdown {
+        position: absolute;
+        background-color: #ffffff;
+        top: 50%;
+        right: 20%;
+        max-width: 540px;         
+        padding: 16px 24px 24px;
+        box-shadow: 0 1.125rem 2.5rem -1.25rem rgba(0, 27, 75, .2), 0 .25rem .625rem -.25rem rgba(0, 27, 75, .06);
+        border-radius: .625rem;  
+    }
+    /* .hero-right-img{
+        height: 464px;
+    object-fit: cover;
+} */
+    .our-tech-behind,
+    .supported-crypto-assets,
+    .how-it-works,
+    .why-deliquifi {
+        padding-top: 80px;
+    }
+
+    .heading-content{
+        padding: 0px 0px 16px;
+    }    
+
+    .supported-crypto-assets h1,   
+    .our-tech-behind h1:first-of-type, 
+    .how-it-works h1,
+    .why-deliquifi h1{
+        color: var(--darkblue);
+        font-weight: bold;
+        font-size: 48px;
+    }
+
+
+
+    .supported-crypto-assets p,
+    .why-deliquifi p{
+        margin: 0px 0px 16px;
+    }
+    
+    .deliquifi-inner-card{
+        border: 0.5px solid #d6c7f0;
+        padding: 80px 0px;
+        gap: 3 ;
+        padding: 48px;
+        border-radius: 1.25rem;
+        background-color: #EEE3FA45;
+    }
+    .deliquifi-inner-card:hover{
+        transition: .4s all;
+        transform: translateY(-1rem)
+    }
+
+    .supported-crypto-assets span,
+    .our-tech-behind span
+    {
+        color: #722ee7;
+    }
+    
+
+    .crypto-asset{
+        margin: 32px 28.4px;
+        padding: 0 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .section-our-tech{        
+        padding-bottom: 80px;
+        background-color: var(--lightgrey);
+    }
+
+    .our-tech-behind-inner-card {
+        background-color: #ffffff;
+        padding: 2rem;
+        margin-top: 1rem;
+        border-radius: 2rem;
+        text-align: start;
+        position: relative;
+    }
+    .our-tech-behind > h1 {
+        margin-bottom: 50px;
+    }
+    .our-tech-behind-inner-card:checked{
+        background-color: var(--lightgrey);
+        
+    }
+
+    .our-tech-behind-inner-card{
+        position: relative;
+        padding: 3.125rem 3.125rem 3.125rem 3.125rem;
+    }
+
+    .our-tech-behind-inner-card > :first-child{
+        position: absolute;
+        top: -10%;
+        left: -2%;
+    }
+
+    .our-tech-behind .col{
+        margin-top: 1rem; 
+        
+    }
+
+    .how-it-works .col {
+        margin-top: 2rem;
+    }
+    
+    .how-it-works .col > div{
+        background-color: var(--lightgrey);
+        border: 0.5px solid var(--darkblue);
+        border-radius: 1.25rem; 
+        /* margin-top: 1rem; */
+        height: 100%;
+        padding: 26px 32px;
+        text-align: start;        
+    }
+    .how-it-works .col > div > :nth-child(2){
+        margin-top: 1.5rem;
+    }
+    .how-it-works .col > div > :nth-child(2) h2{
+        font-size: 20px;
+        font-weight: 700;      
+    }
+    
+    .get-started{        
+        margin-top:48px;
+        padding: 48px;
+        background-color: var(--lightgrey);
+        border-radius: 2rem;
+    }
+
+    .get-started h1{
+        color: var(--darkblue);
+        font-weight: bold;
+        margin-bottom: 40px;
+    }
+    
+    .get-started-nav{
+        padding: 12px;
+        background-color: #722ee717;                
+    }
+
+    
+    .get-started-nav li{
+        font-size: 16px;
+        color: var(--darkblue);        
+    }
+
+    .get-started-nav button{
+        padding: 12px;
+        color: #000;
+        font: Manrope,sans-serif;
+        font-size: 18px;
+        font-weight: 500;
+    }
+    
+
+    footer{
+        padding: 50px 0px;
+    }
+
+    footer a{
+        text-decoration: none;
+        color: #000;
+        font: 15px Manrope,sans-serif;
+        font-weight: 500;
+    }
+
+    form label {
+        color: #000;
+        font: 15px Manrope,sans-serif;
+        font-weight: 500;
+    }
+
+    .footer-inner-container{        
+        gap: 3.25rem;
+        
+    }
+
+    .form-submission {
+        margin: 16px 0px 0px 0px;
+        padding: 15px 0px;
+    }
+
+    .form-submission input{
+        background-color: var(--darkblue);
+    }
+
+    .get-started-form .form-control, 
+    .get-started-form .form-select{
+        padding: .9375rem 1.1875rem;
+        border: 1px solid var(--lightblue);
+    }
+    
+    
+    
+    /* bootstrap classes customization */
+
+    .dropdown:hover .dropdown-menu{
+        display: block;
+        margin-top: 0;  
+        position: absolute; 
+        inset: 0px 0px auto auto; 
+        margin: 0px; 
+        transform: translate3d(0.296875px, 40px, 0px); /* translate can be used */
+    }
+    
+    .dropdown .dropdown-menu {
+        display: none;
+
+    }
+    
+    .nav-pills .nav-link.active{
+        background-color: var(--lightblue);
+        color: #ffffff;
+    }
+
+    .nav-link .nav-pill{
+        color: #ffffff;
+    }
+
+    /* This will be not displayed for larger breakpoints */
+    #carouselExampleFade{
+        display: none;
+    }
+
+
+    .carousel-item{
+        padding: 5rem;        
+    }
+
+    .carousel-control-next-icon,.carousel-control-prev-icon{
+        color: #000;
+    }
+    
+/* Responsive */      
+/*   small breakpoint */
+@media (max-width: 563px){
+    .smooth-trading {
+        font-size: 16px;        
+    }
+    
+    .hero-tagline{        
+        padding: 0px;
+        font-size: 20px;
+        
+    }
+
+
+   
+}
+
+
+
+/*  medium breakpoint */
+
+@media (max-width: 768px){
+    .how-it-works h1,
+    .our-tech-behind h1,
+    .supported-crypto-assets h1,
+    .why-deliquifi h1{
+        font-size: 28px;
+    }  
+
+    #carouselExampleFade{
+        display: block;
+    }
+
+    .crypto-assets-outer > .row{
+        display: none;
+    }
+    
+}
+/*  large breakpoint */
+
+@media screen and (max-width: 991px) {
+  .dropdown-toggle.show::after {
+    border-top: 0;
+    border-bottom: 0.3em solid;
+  }
+
+  
+}
+
+@media screen and (min-width: 992px) {
+    
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+  .dropdown .dropdown-menu {
+    display: none;
+  }
+
+}
+
+    /*  extra large breakpoint */
+@media (max-width: 1200px){
+    .logo-logo{
+            margin-left: -20px;
+    }
+    .text-start strong{
+        font-size: 35px;
+    }
+
+    .hero-container{
+        padding: 20px 20px;
+    }
+
+    .talk-sales{
+        text-align: center;
+    }
+
+    .deliquifi-inner-card{
+        border: 0.5px solid #d6c7f0;
+        padding: 80px 0px;
+        gap: 3 ;
+        padding: 48px;
+        border-radius: 1.25rem;
+        background-color: #EEE3FA45;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .dropdown:hover .dropdown-menu{
+        margin-top: 0;  
+        position: static; 
+        inset: auto auto auto 0%;
+        width: 100%;
+        height: 252px;
+        margin: 0px; 
+        transform: none; 
+        /* transform: translate3d(0.296875px, -20%, 0px); */
+        overflow-y: scroll;
+        scrollbar-width: thin;           
+    }
+
+
+
+}
+
